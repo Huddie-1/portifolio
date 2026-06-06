@@ -1,7 +1,7 @@
 # Personal Portfolio Website
 
 A modern, responsive personal portfolio website built with vanilla HTML, CSS, and JavaScript. Features smooth animations, mobile-responsive design, and professional styling.
-Check it out here: https://jadkinsgr.github.io/ProjectPortfolio/
+Check it out here: https://huddie-1.github.io/portifolio/
 
 ## ✨ Features
 
@@ -24,33 +24,9 @@ Check it out here: https://jadkinsgr.github.io/ProjectPortfolio/
 2. Upload all files to the repository
 3. Go to Settings > Pages
 4. Select "Deploy from a branch" and choose "main"
-5. Your site will be available at `https://jadkinsgr.github.io/my-portfolio`
+5. Your site will be available at `https://huddie-1.github.io/portifolio/`
 
-### 2. Netlify
-**Cost**: Free tier with generous limits
-**Custom Domain**: Yes (free)
-**Setup**:
-1. Create account at netlify.com
-2. Drag and drop your project folder
-3. Instant deployment with custom URL
-4. Automatic HTTPS and global CDN
 
-### 3. Vercel
-**Cost**: Free for personal projects
-**Custom Domain**: Yes (free)
-**Setup**:
-1. Create account at vercel.com
-2. Import from GitHub or upload directly
-3. Automatic deployments on code changes
-4. Built-in analytics and performance monitoring
-
-### 4. Surge.sh
-**Cost**: Free for unlimited static sites
-**Custom Domain**: Yes (paid)
-**Setup**:
-1. Install: `npm install -g surge`
-2. Run `surge` in project directory
-3. Follow prompts for instant deployment
 
 ## 📁 Project Structure
 
